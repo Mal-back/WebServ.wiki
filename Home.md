@@ -15,3 +15,9 @@ Hypertext Transfer Protocol (HTTP) is an [application-layer](https://en.wikipedi
 ## Structuration
 
 event loop, data structures for "requests" and "responses" and "configuration", and code to parse/generate those data structures...
+
+***
+
+## Resources to read
+
+[42 Resources - Webserv](https://github.com/jotavare/42-resources?tab=readme-ov-file#webserv)
